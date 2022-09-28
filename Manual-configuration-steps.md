@@ -23,5 +23,5 @@ Configure Mail server:
    eg. `HGETALL  module/mail1/srv/tcp/imap` and `HGETALL  module/mail1/srv/tcp/submission`
 1. Set the SMTP host,  Properties (system) --> Service: com.sonicle.webtop.core, Key: smtp.host
 1. Set the IMAP host,  Properties (system) --> Service: com.sonicle.webtop.mail, Key: default.host
-1. Get the `vmail` credential api-cli run module/mail1/reveal-master-credentials
+1. Get the `vmail` credential eg. `api-cli run module/mail1/reveal-master-credentials`
 1. Add `vmail` password,  Properties (system) --> Add --> com.sonicle.webtop.mail --> Key: nethtop.vmail.secret
